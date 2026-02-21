@@ -1,0 +1,109 @@
+ body{
+
+            background-image: url("https://kartinki.pics/uploads/posts/2020-09/1600135468_4-p-fon-minimalizm-dlya-prezentatsii-5.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            /* margin-left: 20%;
+            margin-right: 20%; */
+            padding: 10px;
+            text-align: center;
+            text-align: center;
+            color: #5a816e	;
+             font-size: 20px;
+              font-weight: 400;
+        }
+.coffeSection{
+ color:black
+}
+.teaSection{
+color:black
+}
+.lemonadeSection{
+color:black
+}
+.drinksBody{
+ background-image: url(https://i.pinimg.com/736x/7f/79/58/7f7958f5c632fc8a2f545313667468aa.jpg);
+ border-radius: 4px;
+}
+.subtitle{
+ color:#000000;
+ font-style: italic;
+  font-size: 25px;
+}
+.description{
+background-color:rgba(255, 255, 255, 0.737) ;
+border: 5px solid rgba(0, 0, 0, 0.387)  ;
+border-radius: 10px;
+padding: 25px;
+margin-bottom: 50px;
+
+}#marked-list{
+background-color: rgba(255, 255, 255, 0.737) ;
+font-size: 20px;
+padding: 25px;
+border-radius: 10px;
+border: 5px solid rgba(0, 0, 0, 0.387)  ;
+}
+#marked-list ul{
+list-style-type: none;
+}
+#marked-list li{
+background-color: rgb(255, 255, 255, 0.737);
+padding-bottom: 5px;
+border: 1px solid gray;
+border-radius: 3px;
+padding-bottom: 5px;
+}
+#marked-list span{
+color: #5a816e
+}
+/* этот селектор применяется к непосещенным ссылкам */
+a:link{
+        color:#0070d2
+}
+/* этот селектор применяется к посещенным ссылкам */
+
+
+a:hover{
+        color:#0070d2
+}
+a{
+        font-weight: 500;
+        text-decoration: none;
+        color: #000000;
+        transition: 0.3s;
+        font-size: 25px
+}
+
+aside {
+        border-radius: 4px;
+        height: 475px;
+    background-color: #e1d180;
+    color: white;
+    padding: 15px;
+    margin-left: 20px;
+    flex: 1;
+}
+.lol{
+display: flex;
+}
+main {
+    
+    padding: 10px;
+    
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
